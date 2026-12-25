@@ -1,0 +1,104 @@
+{
+  "verified_at_utc": "2026-12-25T16:09:25Z",
+  "thresholds": {
+    "max_offset_ms": 16.667,
+    "max_drop_rate": 0.01,
+    "min_coverage": 0.99
+  },
+  "sessions": [
+    {
+      "id": "session_01",
+      "seed": 11,
+      "problems": [],
+      "frames_states": 2365,
+      "frames_inputs": 2364,
+      "frames_tsv": 2365,
+      "frames_video": 2365,
+      "fps": 60.0,
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "duration_s": 39.42,
+      "duration_expected_s": 39.417,
+      "drop_rate": 0.0,
+      "coverage": 1.0,
+      "alignment": {
+        "sampled_frames": 473,
+        "decided_frames": 433,
+        "ambiguous_frames": 40,
+        "decided_ratio": 0.9154,
+        "method": "mp4 解码 64x36 灰度 vs 源帧 JPEG，±2 帧窗口 MSE；最佳须优于次佳 10% 才计为可判定",
+        "zero_offset_count": 433,
+        "offset_histogram": {
+          "0": 433
+        },
+        "max_abs_offset_ms": 0.0,
+        "mean_mse": 4.95
+      },
+      "ok": true
+    },
+    {
+      "id": "session_02",
+      "seed": 7,
+      "problems": [],
+      "frames_states": 1640,
+      "frames_inputs": 1639,
+      "frames_tsv": 1640,
+      "frames_video": 1640,
+      "fps": 60.0,
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "duration_s": 27.33,
+      "duration_expected_s": 27.333,
+      "drop_rate": 0.0,
+      "coverage": 1.0,
+      "alignment": {
+        "sampled_frames": 409,
+        "decided_frames": 373,
+        "ambiguous_frames": 36,
+        "decided_ratio": 0.912,
+        "method": "mp4 解码 64x36 灰度 vs 源帧 JPEG，±2 帧窗口 MSE；最佳须优于次佳 10% 才计为可判定",
+        "zero_offset_count": 373,
+        "offset_histogram": {
+          "0": 373
+        },
+        "max_abs_offset_ms": 0.0,
+        "mean_mse": 5.16
+      },
+      "ok": true
+    },
+    {
+      "id": "session_03",
+      "seed": 37,
+      "problems": [],
+      "frames_states": 2212,
+      "frames_inputs": 2211,
+      "frames_tsv": 2212,
+      "frames_video": 2212,
+      "fps": 60.0,
+      "codec": "h264",
+      "width": 640,
+      "height": 360,
+      "duration_s": 36.87,
+      "duration_expected_s": 36.867,
+      "drop_rate": 0.0,
+      "coverage": 1.0,
+      "alignment": {
+        "sampled_frames": 442,
+        "decided_frames": 402,
+        "ambiguous_frames": 40,
+        "decided_ratio": 0.9095,
+        "method": "mp4 解码 64x36 灰度 vs 源帧 JPEG，±2 帧窗口 MSE；最佳须优于次佳 10% 才计为可判定",
+        "zero_offset_count": 402,
+        "offset_histogram": {
+          "0": 402
+        },
+        "max_abs_offset_ms": 0.0,
+        "mean_mse": 5.02
+      },
+      "ok": true
+    }
+  ],
+  "result": "PASS"
+}
