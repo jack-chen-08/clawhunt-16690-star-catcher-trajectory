@@ -1,0 +1,14 @@
+{
+  "seed": 11,
+  "frames_requested": 900,
+  "frames_played": 900,
+  "status": "playing",
+  "score": 95,
+  "browser_sha256": "3f00e4286cfe4b7710a82f2b13da8cdf01893bc3832df11618248bbfaa7bd07d",
+  "node_sha256": "3f00e4286cfe4b7710a82f2b13da8cdf01893bc3832df11618248bbfaa7bd07d",
+  "sha256_match": true,
+  "canvas_unique_colors_sampled": 152,
+  "js_errors": [],
+  "chromium": "playwright chromium-1260 (headless, --no-sandbox)",
+  "result": "PASS"
+}

@@ -1,0 +1,111 @@
+commit 3c3089c22157fef083ece2905fa6d59c3b008300
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:11:21 +0800
+
+    docs: 版本号表述改为不写死提交数（git.log 每次导出刷新）
+
+ DELIVERY.md | 2 +-
+ README.md   | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+
+commit 3de8c3d2caf9be97a98bdc02ba7586dd9151f8f2
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:11:12 +0800
+
+    docs: 验收标准改引需求原句 + README 补格式说明（快照字段/命名/运行方式）
+
+ DELIVERY.md   | 11 +++++------
+ PROVENANCE.md |  4 ++--
+ README.md     | 34 ++++++++++++++++++++++++++++------
+ 3 files changed, 35 insertions(+), 14 deletions(-)
+
+commit 18ea1221973860028dcee407a739466e698607d7
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:36 +0800
+
+    chore: 导出 git.log（版本历史）+ 刷新 sha256 清单
+
+ PROVENANCE.md |  5 ++--
+ git.log       | 80 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 83 insertions(+), 2 deletions(-)
+
+commit 51f4e3d8904fe253421ef65e1c279721c434398a
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    docs: 来源与授权登记 + 逐件 sha256 清单
+
+ PROVENANCE.md            | 53 +++++++++++++++++++++++++++++++++++
+ tools/make_provenance.py | 72 ++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 125 insertions(+)
+
+commit 08726b9a7a70243219cae6ab4aa75df8ee03e568
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    docs: README 验收对照 / 设计草案 / 交付说明 / 改动记录 / 许可
+
+ CHANGELOG.md | 33 ++++++++++++++++++++++++++
+ DELIVERY.md  | 46 +++++++++++++++++++++++++++++++++++++
+ DESIGN.md    | 75 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ LICENSE      | 26 +++++++++++++++++++++
+ README.md    | 65 ++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 5 files changed, 245 insertions(+)
+
+commit e8a0fe4e36b7e6dd9c818ee45b8c56962e6312ad
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    test: 15 条逻辑回归 + 逐帧快照 sha256 + headless Chromium 冒烟 + run.sh 一键自检
+
+ evidence/browser_smoke.json   |  14 ++++
+ evidence/browser_smoke_11.png | Bin 0 -> 15855 bytes
+ run.sh                        |  26 ++++++
+ tests/logic.test.mjs          | 182 ++++++++++++++++++++++++++++++++++++++++++
+ tools/browser_smoke.py        | 135 +++++++++++++++++++++++++++++++
+ tools/trace.mjs               |  13 +++
+ 6 files changed, 370 insertions(+)
+
+commit a9c140190c3ac76ac64b2e05fa64c854dfa2d546
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    feat(render): canvas 2D 程序化渲染 + 入口页 + 自建 SVG 素材
+
+ assets/background.svg   | 145 ++++++++++++++++++++++++++++++++++++++++++++++++
+ assets/favicon.svg      |   4 ++
+ src/game.html           |  27 +++++++++
+ src/main.mjs            |  97 ++++++++++++++++++++++++++++++++
+ src/render/renderer.mjs | 110 ++++++++++++++++++++++++++++++++++++
+ 5 files changed, 383 insertions(+)
+
+commit cc35b345a74c9d5f92d37ea6858af00464aa8384
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    feat(bot): 前瞻 3s 脚本玩家 v2（8px 候选格 + 同分取最近）+ 无头对局工具
+
+ src/core/bot.mjs   | 51 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ tools/simulate.mjs | 25 +++++++++++++++++++++++++
+ 2 files changed, 76 insertions(+)
+
+commit e03855554bd7a5c3d8b874b8c4651086448b9cc1
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    feat(core): 确定性 60Hz 逻辑层 step()/snapshot() 与整局驱动器
+
+ src/core/logic.mjs   | 169 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ src/core/session.mjs |  14 +++++
+ 2 files changed, 183 insertions(+)
+
+commit 8426b6db1489d4b9531f5117c41eac4721781eac
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:06:33 +0800
+
+    chore: 工程骨架（package.json / config / rng）——ESM 零依赖，画布 640x360，60Hz 固定步长
+
+ package.json        | 12 ++++++++++++
+ src/core/config.mjs | 27 +++++++++++++++++++++++++++
+ src/core/rng.mjs    | 15 +++++++++++++++
+ 3 files changed, 54 insertions(+)
