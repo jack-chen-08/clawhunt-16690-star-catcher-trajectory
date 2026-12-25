@@ -1,0 +1,105 @@
+commit bcf1ec24b8240d61b8054fbc2f914d1856fe2502
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    docs: 来源与授权登记 + 逐件 sha256 清单
+
+ PROVENANCE.md            | 86 ++++++++++++++++++++++++++++++++++++++++++++++++
+ tools/make_provenance.py | 72 ++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 158 insertions(+)
+
+commit 3cc246dbab5d961a43f5911b63d302b8b8de5e93
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    docs: README 结构与格式说明（三要素对齐契约）/ 交付说明 / 改动记录 / 许可
+
+ CHANGELOG.md |  20 ++++++++++++
+ DELIVERY.md  |  45 +++++++++++++++++++++++++++
+ LICENSE      |  26 ++++++++++++++++
+ README.md    | 100 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 191 insertions(+)
+
+commit 34851c4d023a01fdecb1e1bbe5a8b3d7179bc565
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    chore: 工程快照 game/（= 16646 交付工程提交 ef98e88，含自身自检）
+
+ game/CHANGELOG.md                  |  33 +++++++
+ game/DELIVERY.md                   |  45 +++++++++
+ game/DESIGN.md                     |  75 +++++++++++++++
+ game/LICENSE                       |  26 ++++++
+ game/PROVENANCE.md                 |  54 +++++++++++
+ game/README.md                     |  87 ++++++++++++++++++
+ game/assets/background.svg         | 145 +++++++++++++++++++++++++++++
+ game/assets/favicon.svg            |   4 +
+ game/evidence/browser_smoke.json   |  14 +++
+ game/evidence/browser_smoke_11.png | Bin 0 -> 15855 bytes
+ game/git.log                       | 111 ++++++++++++++++++++++
+ game/package.json                  |  12 +++
+ game/run.sh                        |  26 ++++++
+ game/src/core/bot.mjs              |  51 +++++++++++
+ game/src/core/config.mjs           |  27 ++++++
+ game/src/core/logic.mjs            | 169 ++++++++++++++++++++++++++++++++++
+ game/src/core/rng.mjs              |  15 +++
+ game/src/core/session.mjs          |  14 +++
+ game/src/game.html                 |  27 ++++++
+ game/src/main.mjs                  |  97 ++++++++++++++++++++
+ game/src/render/renderer.mjs       | 110 ++++++++++++++++++++++
+ game/tests/logic.test.mjs          | 182 +++++++++++++++++++++++++++++++++++++
+ game/tools/browser_smoke.py        | 135 +++++++++++++++++++++++++++
+ game/tools/make_provenance.py      |  72 +++++++++++++++
+ game/tools/simulate.mjs            |  25 +++++
+ game/tools/trace.mjs               |  13 +++
+ 26 files changed, 1569 insertions(+)
+
+commit cebbd59127368c0445574038a01e26c06c16f5b7
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    test: 轨迹校验器（计数/时间戳/帧率/丢帧/覆盖/对齐实测）+ run.sh 自检
+
+ evidence/samples/session_01_f00000.png | Bin 0 -> 19457 bytes
+ evidence/samples/session_01_f01182.png | Bin 0 -> 29415 bytes
+ evidence/samples/session_01_f02364.png | Bin 0 -> 43897 bytes
+ evidence/samples/session_02_f00000.png | Bin 0 -> 19457 bytes
+ evidence/samples/session_02_f00820.png | Bin 0 -> 30195 bytes
+ evidence/samples/session_02_f01639.png | Bin 0 -> 47555 bytes
+ evidence/samples/session_03_f00000.png | Bin 0 -> 19457 bytes
+ evidence/samples/session_03_f01106.png | Bin 0 -> 29768 bytes
+ evidence/samples/session_03_f02211.png | Bin 0 -> 43204 bytes
+ run.sh                                 |  34 ++++++
+ tools/verify_traj.py                   | 204 +++++++++++++++++++++++++++++++++
+ 11 files changed, 238 insertions(+)
+
+commit 1525cdd1b8c47ea8437e3a8c45084f9cad32e67e
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    feat: 三场 60fps 游玩轨迹（3×mp4/tsv/inputs/states + timeline.json，6217 帧）
+
+ capture/inputs/session_01.jsonl | 2364 ++++++++++++++++++++++++++++++++++++++
+ capture/inputs/session_02.jsonl | 1639 +++++++++++++++++++++++++++
+ capture/inputs/session_03.jsonl | 2211 ++++++++++++++++++++++++++++++++++++
+ capture/states/session_01.jsonl | 2365 ++++++++++++++++++++++++++++++++++++++
+ capture/states/session_02.jsonl | 1640 +++++++++++++++++++++++++++
+ capture/states/session_03.jsonl | 2212 ++++++++++++++++++++++++++++++++++++
+ capture/timeline.json           |   66 ++
+ capture/verification.json       |  104 ++
+ capture/video/session_01.mp4    |  Bin 0 -> 1036118 bytes
+ capture/video/session_01.tsv    | 2366 +++++++++++++++++++++++++++++++++++++++
+ capture/video/session_02.mp4    |  Bin 0 -> 727543 bytes
+ capture/video/session_02.tsv    | 1641 +++++++++++++++++++++++++++
+ capture/video/session_03.mp4    |  Bin 0 -> 946492 bytes
+ capture/video/session_03.tsv    | 2213 ++++++++++++++++++++++++++++++++++++
+ 14 files changed, 18821 insertions(+)
+
+commit 4dbf61f634a12c85ee48275097726698aa18baca
+Author: jack-chen-08 <jack-chen-08@users.noreply.github.com>
+Date:   2026-12-26 00:12:19 +0800
+
+    feat(capture): 60fps 三流采集器（Playwright headless 逐帧 + ffmpeg CFR 封装）
+
+ tools/capture_traj.py | 194 ++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 194 insertions(+)

@@ -21,7 +21,7 @@
 - 义务：保留许可与版权声明、不得删除本登记文件。
 - 无担保条款：按现状提供。
 
-## 三、逐件 sha256 清单（共 57 件）
+## 三、逐件 sha256 清单（共 58 件）
 
 | 文件 | 字节 | sha256 |
 |:--|--:|:--|
@@ -78,6 +78,7 @@
 | `game/tools/make_provenance.py` | 2827 | `06e539c30da6116e45fdc111d71ae3398995bc58d4d530bb1bb92d9d825114b7` |
 | `game/tools/simulate.mjs` | 1022 | `46a70a470b77cd8a9ee29d32ac63740ffb6d218e71b5dd54ebbefc5d07e3cde9` |
 | `game/tools/trace.mjs` | 741 | `719c2b33a739d5adc11cdc45871e745e53468fd6b0658b97d6dc3e9a9bdbba00` |
+| `git.log` | 5146 | `82462c955a41fd16793ad6d7d6c40c9e8ae49b00246de6a495ec9ab88a3bc295` |
 | `run.sh` | 1228 | `2470a1bb2995bd34560d301f45b85cbdda5227a808cb5017e9b67c9a8bdbe91b` |
 | `tools/capture_traj.py` | 7833 | `ca40a6859373a2c97c93507df50f6c822639a098b5d841d9b1912847c04ff002` |
 | `tools/make_provenance.py` | 2989 | `712ca545792c6204134e2c4d471a748bb1c4d8580f8d3064b24b480de78f3b0e` |
